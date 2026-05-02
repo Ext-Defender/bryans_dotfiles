@@ -30,10 +30,8 @@ set nowrap
 set list
 set listchars=eol:.,tab:>-,trail:~,extends:>,precedes:<
 
-set cursorline
 set colorcolumn=80
 set number
-set relativenumber
 set scrolloff=8
 set signcolumn=yes
 
@@ -49,3 +47,9 @@ set smartcase
 set incsearch
 nnoremap <CR> :now<CR><CR>:<backspace>
 
+" automatically close
+inoremap " ""<left>
+inoremap ' ''<left>
+"inoremap ( ()<left>
+inoremap [ []<left>
+inoremap {<CR> {<CR><Space><CR>}<up><Right><Right><Right><Right>
